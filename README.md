@@ -1,7 +1,3 @@
-- 👋 Hi, I’m @juanmediavillaa
-- 👀 I’m interested in machine learning, web development, finance, and cryptocurrencies
-- 🌱 I’m currently learning web development with HTML, CSS and JavaScript
-- 💞️ I’m looking to collaborate on any cool project
 
 
 <!---

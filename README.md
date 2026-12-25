@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Juan Mediavilla: machine learning, probabilistic models and AI agents that check their own work" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img alt="Juan Mediavilla: machine learning, probabilistic models and AI agents that check their own work" src="header-light.svg" width="100%">
 </picture>
 
 I'm a machine learning graduate based in London (MSc Machine Learning at UCL, BSc Data Science and Artificial Intelligence at Leiden). Most of what I build sits where probabilistic modelling meets AI agents. I use agents to do research at a pace I couldn't manage on my own, and I spend most of my effort making sure I can trust what they produce.
